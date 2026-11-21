@@ -1,14 +1,12 @@
 {
-  "version": "1.4.5",
+  "version": "1.4.6",
   "apk": "http://snow.pikamc.vn:25163/apk/update.apk",
   "changelog": {
-    "title": "Cập nhật phiên bản 1.4.5",
-    "description": "Sửa một số lỗi.",
+    "title": "Cập nhật phiên bản 1.4.6",
+    "description": "Cập nhật tính năng.",
     "features": [
-      "Sửa lỗi trả lời ghi chú chạm giữ và ghi chú đối phương để trả lời ghi chú của họ.",
-      "Sửa lỗi lưu ảnh/video chất lượng gốc.",
-      "Sửa lỗi xem video trên app.",
-      "Thêm tính năng chat nhắn tin trên app."
+      "Cập nhật thêm chức năng trả lời ảnh vẽ.",
+      "Xem nội dung trả lời ở trang profile kéo xuống dưới cùng"
     ]
   }
 }
