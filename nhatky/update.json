@@ -1,12 +1,15 @@
 {
-  "version": "1.4.6",
+  "version": "2.0.0",
   "apk": "http://snow.pikamc.vn:25163/apk/update.apk",
   "changelog": {
-    "title": "Cập nhật phiên bản 1.4.6",
+    "title": "Cập nhật phiên bản 2.0.0",
     "description": "Cập nhật tính năng.",
     "features": [
       "Cập nhật thêm chức năng trả lời ảnh vẽ.",
-      "Xem nội dung trả lời ở trang profile kéo xuống dưới cùng"
+      "Sửa toàn bộ bố cục và update liquid glass",
+      "Trạng thái nhớ nhung",
+      "Trạng thái của Tea camera theo thời gian thực",
+      "tổng quan ảnh, lượt nhớ nhung v.v"
     ]
   }
 }
