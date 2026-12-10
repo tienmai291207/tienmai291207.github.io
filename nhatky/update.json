@@ -1,12 +1,14 @@
 {
-  "version": "2.0.1",
+  "version": "2.1.2",
   "apk": "http://snow.pikamc.vn:25163/apk/update.apk",
   "changelog": {
-    "title": "Cập nhật phiên bản 2.0.1",
+    "title": "Cập nhật phiên bản 2.1.2",
     "description": "Cập nhật tính năng.",
     "features": [
-      "Thêm chức năng nhắc hẹn",
-      "Tối ưu khi xem tea "
+      "Thêm chức năng nhớ nhung ở trung tâm điều khiển",
+      "Thêm giao diện tối ưu cho máy yếu",
+      "Thêm nhiều loại widget khác nhau",
+      "Thêm widget nhắc hẹn"
     ]
   }
 }
