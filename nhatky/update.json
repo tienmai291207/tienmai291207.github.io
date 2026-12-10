@@ -1,8 +1,8 @@
 {
-  "version": "2.1.2",
+  "version": "2.1.3",
   "apk": "http://snow.pikamc.vn:25163/apk/update.apk",
   "changelog": {
-    "title": "Cập nhật phiên bản 2.1.2",
+    "title": "Cập nhật phiên bản 2.1.3",
     "description": "Cập nhật tính năng.",
     "features": [
       "Thêm chức năng nhớ nhung ở trung tâm điều khiển",
