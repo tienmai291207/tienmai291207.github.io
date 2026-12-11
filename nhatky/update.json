@@ -1,15 +1,16 @@
 {
-  "version": "2.1.4",
+  "version": "2.3.11",
   "apk": "http://snow.pikamc.vn:25163/apk/update.apk",
   "changelog": {
-    "title": "Cập nhật phiên bản 2.1.4",
+    "title": "Cập nhật phiên bản 2.3.11",
     "description": "Cập nhật tính năng.",
     "features": [
-      "Thêm chức năng nhớ nhung ở trung tâm điều khiển",
-      "Thêm giao diện tối ưu cho máy yếu",
-      "Thêm nhiều loại widget khác nhau",
-      "Thêm widget nhắc hẹn",
-      "Thêm chức năng đo FPS"
+      "Thêm giao diện tuyết rơi",
+      "Thêm nhắc hẹn hàng tuần",
+      "Thêm thư tương lai",
+      "Thêm chuỗi app",
+      "Thêm chức năng lời nhắc",
+      "Trạng thái kiểu mới"
     ]
   }
 }
